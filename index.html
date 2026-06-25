@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Benjamin Dushime — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <span class="nav__logo">
+        <img src="./image/benjamin (1).png" alt="BD" class="nav__avatar" />
+        BD<small>_dushime</small>
+      </span>
+
+      <ul class="nav__links">
+        <li><a href="#about" class="active">about</a></li>
+        <li><a href="#education">education</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="menuBtn">[menu]</button>
+    </nav>
+
+    <div class="nav__drawer" id="drawer">
+      <a href="#about" onclick="closeMenu()">./about</a>
+      <a href="#education" onclick="closeMenu()">./education</a>
+      <a href="#experience" onclick="closeMenu()">./experience</a>
+      <a href="#skills" onclick="closeMenu()">./skills</a>
+      <a href="#projects" onclick="closeMenu()">./projects</a>
+      <a href="#contact" onclick="closeMenu()">./contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <div class="hero__tag">▸ PORTFOLIO / BENJAMIN DUSHIME</div>
+          <h1 class="hero__name">Benjamin<br /><span>Dushime</span></h1>
+          <div class="hero__title">Aspiring Web Developer &amp; STEM Innovator</div>
+          <p class="hero__bio">
+            High school student from Kigali, Rwanda — building the web, one
+            line at a time. Passionate about technology, community impact,
+            and Rwanda's growing digital future.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn-primary">view_projects()</a>
+            <a href="#contact" class="btn-outline">get_in_touch()</a>
+          </div>
+          <div class="hero__meta">
+            <div class="hero__meta-item">
+              <label>location</label><span>Kigali, Nyarugenge · Rwanda</span>
+            </div>
+            <div class="hero__meta-item">
+              <label>whatsapp</label><span>+250 792 828 335</span>
+            </div>
+            <div class="hero__meta-item">
+              <label>status</label><span>open to opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__photo-wrap">
+          <div class="hero__photo-frame">
+            <img src=".\image/benjamin (1).png" alt="Benjamin Dushime" class="hero__photo" />
+            <div class="hero__photo-grid"></div>
+            <div class="hero__photo-corner hero__photo-corner--tl"></div>
+            <div class="hero__photo-corner hero__photo-corner--br"></div>
+            <div class="hero__photo-tag">
+              <span class="pulse-dot"></span>BENJAMIN.DUSHIME
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-label">
+        <span class="section-label__num">01.</span>
+        <h2 class="section-label__title">about_me</h2>
+        <div class="section-label__line"></div>
+      </div>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            I'm Benjamin Dushime, a student at Liquidnet Family High School
+            within Agahozo-Shalom Youth Village, Rwanda. I study Mathematics,
+            Physics, Economics, and Geography — a combination I chose because I
+            love the way numbers and systems explain our world.
+          </p>
+          <p>
+            Outside the classroom, I've found my passion in code. I started with
+            FreeCodeCamp's Introduction to Computer Science in 2024 and haven't
+            stopped building since. I'm currently learning HTML, CSS, and
+            JavaScript — crafting small projects that teach me something new
+            every day.
+          </p>
+          <p>
+            My long-term goal is to contribute to Africa's growing tech
+            ecosystem — building tools that solve real problems for real
+            communities, starting with Rwanda.
+          </p>
+        </div>
+        <div class="about__cards">
+          <div class="info-card">
+            <span class="info-card__icon">⚡</span>
+            <div>
+              <div class="info-card__label">Interests</div>
+              <div class="info-card__value">
+                Robotics &amp; Technology, Public Speaking &amp; Debate, Leadership &amp; Teamwork
+              </div>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">🎓</span>
+            <div>
+              <div class="info-card__label">Education</div>
+              <div class="info-card__value">
+                A-Level · MPGE · Graduating 2028
+              </div>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">🌍</span>
+            <div>
+              <div class="info-card__label">Languages</div>
+              <div class="info-card__value">Kinyarwanda · English · French</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">🏆</span>
+            <div>
+              <div class="info-card__label">Latest Award</div>
+              <div class="info-card__value">
+                Best Discipline Leader, Debate Club 2024
+              </div>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">📜</span>
+            <div>
+              <div class="info-card__label">Certification</div>
+              <div class="info-card__value">
+                Intro to CS — FreeCodeCamp (2024)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="section-label">
+        <span class="section-label__num">02.</span>
+        <h2 class="section-label__title">education</h2>
+        <div class="section-label__line"></div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-card__header">
+          <div>
+            <div class="edu-card__school">Liquidnet Family High School</div>
+            <div class="edu-card__location">
+              Agahozo-Shalom Youth Village · Rwamagana, Rwanda
+            </div>
+          </div>
+          <span class="edu-badge">Expected: July 2028</span>
+        </div>
+        <div class="edu-card__chips">
+          <div class="chip">
+            <label>Level</label><span>Advanced Level (A-Level)</span>
+          </div>
+          <div class="chip">
+            <label>Combination</label
+            ><span>Mathematics, Physics, Economics, Geography (MPGE)</span>
+          </div>
+          <div class="chip">
+            <label>Language</label><span>Full English Instruction</span>
+          </div>
+        </div>
+        <p class="edu-card__desc">
+          A private, full English-instruction school committed to academic
+          excellence in Rwamagana, Rwanda — known for producing Rwanda's next
+          generation of leaders and innovators.
+        </p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-label">
+        <span class="section-label__num">03.</span>
+        <h2 class="section-label__title">experience_&amp;_extracurriculars</h2>
+        <div class="section-label__line"></div>
+      </div>
+      <div class="exp-list">
+        <div class="exp-card">
+          <div class="exp-card__header">
+            <div class="exp-card__org">Irembo Organization</div>
+            <span class="exp-card__period">Sep 2023 – Present</span>
+          </div>
+          <div class="exp-card__role">
+            IT Support &amp; Community Trainer · Kigali, Rwanda
+          </div>
+          <ul class="exp-card__bullets">
+            <li>
+              Collaborated with the IT support team to reduce system downtime
+              by 15%, improving service efficiency.
+            </li>
+            <li>
+              Trained 20+ community members on the Irembo platform, resulting
+              in a 30% increase in user adoption.
+            </li>
+            <li>
+              Supported onboarding of new users through structured, hands-on
+              training sessions.
+            </li>
+          </ul>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card__header">
+            <div class="exp-card__org">
+              Robotics Club – Agahozo-Shalom Youth Village
+            </div>
+            <span class="exp-card__period">Jan 2024 – Present</span>
+          </div>
+          <div class="exp-card__role">
+            Discipline Lead · Rwamagana, Rwanda
+          </div>
+          <ul class="exp-card__bullets">
+            <li>
+              In charge of discipline within the robotics club, keeping
+              sessions focused and productive.
+            </li>
+            <li>
+              Learned teamwork and problem-solving while exploring hands-on
+              STEM innovation.
+            </li>
+          </ul>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card__header">
+            <div class="exp-card__org">
+              Debate Club – Liquidnet Family High School
+            </div>
+            <span class="exp-card__period">Sep 2023 – Present</span>
+          </div>
+          <div class="exp-card__role">
+            Discipline Lead &amp; Junior Trainer · Rwamagana, Rwanda
+          </div>
+          <ul class="exp-card__bullets">
+            <li>
+              Maintained club discipline and time management during formal
+              debate sessions.
+            </li>
+            <li>
+              Helped train junior members in public speaking and respectful,
+              evidence-based debating.
+            </li>
+            <li>Awarded Best Discipline Leader, Debate Club (2024).</li>
+          </ul>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card__header">
+            <div class="exp-card__org">
+              Community Service Club (Umuganda Youth Team)
+            </div>
+            <span class="exp-card__period">Dec 2023 – 2024</span>
+          </div>
+          <div class="exp-card__role">
+            Volunteer Coordinator · Rwamagana, Rwanda
+          </div>
+          <ul class="exp-card__bullets">
+            <li>
+              Led monthly community clean-up initiatives and environmental
+              awareness campaigns.
+            </li>
+            <li>
+              Partnered with local leaders to plant 150+ trees and promote
+              recycling on Environmental Day.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-label">
+        <span class="section-label__num">04.</span>
+        <h2 class="section-label__title">skills</h2>
+        <div class="section-label__line"></div>
+      </div>
+      <div class="skills__grid">
+        <div class="skill-panel">
+          <div class="skill-panel__title">PROGRAMMING</div>
+          <div class="skill-bar">
+            <div class="skill-bar__row">
+              <span class="skill-bar__name">HTML</span
+              ><span class="skill-bar__pct">80%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__row">
+              <span class="skill-bar__name">CSS</span
+              ><span class="skill-bar__pct">75%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__row">
+              <span class="skill-bar__name">JavaScript</span
+              ><span class="skill-bar__pct">55%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill" data-width="55"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__row">
+              <span class="skill-bar__name">Git &amp; GitHub</span
+              ><span class="skill-bar__pct">40%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill" data-width="40"></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-panel">
+          <div class="skill-panel__title">SOFT SKILLS</div>
+          <div class="soft-tags">
+            <span class="soft-tag">Public Speaking</span>
+            <span class="soft-tag">Team Leadership</span>
+            <span class="soft-tag">Problem Solving</span>
+            <span class="soft-tag">Time Management</span>
+            <span class="soft-tag">Community Organizing</span>
+            <span class="soft-tag">Mentorship</span>
+          </div>
+          <div class="skill-panel__title">LANGUAGES</div>
+          <div class="lang-row">
+            <span class="lang-row__name">Kinyarwanda</span
+            ><span class="lang-row__level">Native</span>
+          </div>
+          <div class="lang-row">
+            <span class="lang-row__name">English</span
+            ><span class="lang-row__level">Fluent</span>
+          </div>
+          <div class="lang-row">
+            <span class="lang-row__name">French</span
+            ><span class="lang-row__level">Intermediate</span>
+          </div>
+        </div>
+      </div>
+      <div class="certs-grid">
+        <div>
+          <div class="cert__type">CERTIFICATION</div>
+          <div class="cert__title">Introduction to Computer Science</div>
+          <div class="cert__issuer">FreeCodeCamp · 2024</div>
+        </div>
+        <div>
+          <div class="cert__type">AWARD</div>
+          <div class="cert__title">Best Discipline Leader</div>
+          <div class="cert__issuer">Debate Club, ASYVHS · 2024</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-label">
+        <span class="section-label__num">05.</span>
+        <h2 class="section-label__title">projects</h2>
+        <div class="section-label__line"></div>
+      </div>
+      <div class="projects__grid">
+        <div class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__num">#01</span
+            ><span class="status status--live">live</span>
+          </div>
+          <div class="project-card__title">Personal Portfolio Website</div>
+          <p class="project-card__desc">
+            A responsive personal portfolio showcasing my background, skills,
+            and extracurricular activities. Focused on clean layout and
+            semantic HTML structure.
+          </p>
+          <div class="project-card__stack">
+            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span
+            ><span class="tech-tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__num">#02</span
+            ><span class="status status--done">completed</span>
+          </div>
+          <div class="project-card__title">Community Irembo Guide</div>
+          <p class="project-card__desc">
+            A static educational micro-site helping community members
+            navigate the Irembo government services platform. Built as part
+            of my volunteer training work.
+          </p>
+          <div class="project-card__stack">
+            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__num">#03</span
+            ><span class="status status--progress">in progress</span>
+          </div>
+          <div class="project-card__title">Robotics Club Dashboard</div>
+          <p class="project-card__desc">
+            An internal web dashboard tracking robotics club members, meeting
+            schedules, and project milestones. My first JavaScript
+            DOM-manipulation project.
+          </p>
+          <div class="project-card__stack">
+            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span
+            ><span class="tech-tag">JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" style="padding-bottom: 6rem">
+      <div class="section-label">
+        <span class="section-label__num">06.</span>
+        <h2 class="section-label__title">get_in_touch</h2>
+        <div class="section-label__line"></div>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__text">
+          <p>
+            I'm always excited to connect with developers, mentors, and
+            organizations interested in technology, education, and innovation
+            in Africa. Whether you have an opportunity, a project idea, or
+            just want to say hi — reach out.
+          </p>
+          <div class="contact__rows">
+            <div class="contact__row">
+              <span class="contact__row-label">whatsapp</span>
+              <div class="contact__row-value">
+                <a href="https://wa.me/250792828335" target="_blank" rel="noopener">+250 792 828 335</a>
+              </div>
+            </div>
+            <div class="contact__row">
+              <span class="contact__row-label">location</span>
+              <div class="contact__row-value">Kigali, Nyarugenge · Rwanda</div>
+            </div>
+            <div class="contact__row">
+              <span class="contact__row-label">school</span>
+              <div class="contact__row-value">
+                Agahozo-Shalom Youth Village, Rwamagana
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact__status-box" id="contactForm">
+          <div class="contact__status-comment">// quick_status</div>
+          <div class="contact__status-title">Available for opportunities</div>
+          <div class="contact__status-body">
+            Open to internships, mentorship programs, junior developer roles,
+            and collaborative coding projects — especially those focused on
+            Africa's tech ecosystem.
+          </div>
+
+          <input
+            type="text"
+            id="contactName"
+            placeholder="your_name"
+            class="contact__input"
+            required
+          />
+          <textarea
+            id="contactMsg"
+            placeholder="your_message..."
+            class="contact__input contact__textarea"
+            required
+          ></textarea>
+          <button type="submit" class="btn-primary contact__send">
+            send_via_whatsapp()
+          </button>
+
+          <div class="contact__pulse">
+            <span class="pulse-dot"></span>online · response within 24hrs
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__name">
+        <span>benjamin_dushime</span> · Kigali, Rwanda · <span id="year"></span>
+      </div>
+      <div class="footer__built">built with HTML · CSS · JS</div>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
